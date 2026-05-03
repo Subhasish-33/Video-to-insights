@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+
+# Runtime/cache artifacts
+cache/
+*.log
+*.tmp
+
+# Model/cache directories
+.cache/
+
+# IDE
+.idea/
+.vscode/
